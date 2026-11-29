@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-11-28T03:40:08.990Z",
+  "updatedAt": "2026-11-29T02:44:53.547Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-11-29",
+      "file": "data/snapshots/2026-11-29.json",
+      "quote": {
+        "text": "不登高山，不知天之高也；不临深溪，不知地之厚也。",
+        "from": "劝学",
+        "author": "荀子",
+        "type": "诗词",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-11-28",
       "file": "data/snapshots/2026-11-28.json",
@@ -648,17 +659,6 @@
         "from": "佚名",
         "author": "",
         "type": "哲学",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-09-28",
-      "file": "data/snapshots/2026-09-28.json",
-      "quote": {
-        "text": "Time waits for no one.",
-        "from": "穿越时空的少女",
-        "author": "",
-        "type": "动画",
         "source": "hitokoto"
       }
     }
