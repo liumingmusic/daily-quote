@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-11-29T02:44:53.547Z",
+  "updatedAt": "2026-11-30T03:03:21.976Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-11-30",
+      "file": "data/snapshots/2026-11-30.json",
+      "quote": {
+        "text": "才能是可以栽培开花的，灵感是可以研磨雕琢的。",
+        "from": "排球少年",
+        "author": "及川彻",
+        "type": "动画",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-11-29",
       "file": "data/snapshots/2026-11-29.json",
@@ -648,17 +659,6 @@
         "from": "鹧鸪天·彩袖殷勤捧玉钟",
         "author": "晏几道",
         "type": "诗词",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-09-29",
-      "file": "data/snapshots/2026-09-29.json",
-      "quote": {
-        "text": "生活百般滋味，人生需要笑对。",
-        "from": "佚名",
-        "author": "",
-        "type": "哲学",
         "source": "hitokoto"
       }
     }
