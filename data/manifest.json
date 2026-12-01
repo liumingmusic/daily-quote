@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-11-30T03:03:21.976Z",
+  "updatedAt": "2026-12-01T10:19:28.006Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-01",
+      "file": "data/snapshots/2026-12-01.json",
+      "quote": {
+        "text": "当一切都消失的时候，你会明白生命究竟有何价值。",
+        "from": "冰与火之歌",
+        "author": "",
+        "type": "文学",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-11-30",
       "file": "data/snapshots/2026-11-30.json",
@@ -648,17 +659,6 @@
         "from": "圣经",
         "author": "",
         "type": "哲学",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-09-30",
-      "file": "data/snapshots/2026-09-30.json",
-      "quote": {
-        "text": "舞低杨柳楼心月，歌尽桃花扇底风。",
-        "from": "鹧鸪天·彩袖殷勤捧玉钟",
-        "author": "晏几道",
-        "type": "诗词",
         "source": "hitokoto"
       }
     }
