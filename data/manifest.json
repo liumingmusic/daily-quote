@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-01T10:19:28.006Z",
+  "updatedAt": "2026-12-02T17:09:55.790Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-02",
+      "file": "data/snapshots/2026-12-02.json",
+      "quote": {
+        "text": "沧海月明珠有泪，蓝田日暖玉生烟。",
+        "from": "锦瑟",
+        "author": "李商隐",
+        "type": "诗词",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-01",
       "file": "data/snapshots/2026-12-01.json",
@@ -648,17 +659,6 @@
         "from": "飞鸟集",
         "author": "",
         "type": "文学",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-01",
-      "file": "data/snapshots/2026-10-01.json",
-      "quote": {
-        "text": "将行之事，必将已行；已行之事，必将再行。",
-        "from": "圣经",
-        "author": "",
-        "type": "哲学",
         "source": "hitokoto"
       }
     }
