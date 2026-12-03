@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-02T17:09:55.790Z",
+  "updatedAt": "2026-12-03T21:16:24.405Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-03",
+      "file": "data/snapshots/2026-12-03.json",
+      "quote": {
+        "text": "应该在肩膀上长着自己的脑袋。",
+        "from": "弗拉基米尔.伊里奇.列宁",
+        "author": "",
+        "type": "哲学",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-02",
       "file": "data/snapshots/2026-12-02.json",
@@ -648,17 +659,6 @@
         "from": "eva",
         "author": "",
         "type": "动画",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-02",
-      "file": "data/snapshots/2026-10-02.json",
-      "quote": {
-        "text": "生如夏花之绚烂，死如秋叶之静美。",
-        "from": "飞鸟集",
-        "author": "",
-        "type": "文学",
         "source": "hitokoto"
       }
     }
