@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-03T21:16:24.405Z",
+  "updatedAt": "2026-12-04T10:53:15.398Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-04",
+      "file": "data/snapshots/2026-12-04.json",
+      "quote": {
+        "text": "花褪残红青杏小。燕子飞时，绿水人家绕。",
+        "from": "蝶恋花·春景",
+        "author": "苏轼",
+        "type": "诗词",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-03",
       "file": "data/snapshots/2026-12-03.json",
@@ -648,17 +659,6 @@
         "from": "社会契约论",
         "author": "卢梭",
         "type": "哲学",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-03",
-      "file": "data/snapshots/2026-10-03.json",
-      "quote": {
-        "text": "知道活着的痛苦处的人就能对人温柔，这和软弱是不一样的。",
-        "from": "eva",
-        "author": "",
-        "type": "动画",
         "source": "hitokoto"
       }
     }
