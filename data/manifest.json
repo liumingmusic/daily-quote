@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-04T10:53:15.398Z",
+  "updatedAt": "2026-12-05T03:15:07.217Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-05",
+      "file": "data/snapshots/2026-12-05.json",
+      "quote": {
+        "text": "从来不会生气的人，注定终生遭受欺凌和压制，直至被摧毁和消灭。",
+        "from": "少有人走的路：心智成熟的旅程",
+        "author": "M·斯科特·派克",
+        "type": "哲学",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-04",
       "file": "data/snapshots/2026-12-04.json",
@@ -648,17 +659,6 @@
         "from": "三体",
         "author": "章北海",
         "type": "文学",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-04",
-      "file": "data/snapshots/2026-10-04.json",
-      "quote": {
-        "text": "人生而自由，却无往不在枷锁中。",
-        "from": "社会契约论",
-        "author": "卢梭",
-        "type": "哲学",
         "source": "hitokoto"
       }
     }
