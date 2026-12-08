@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-07T02:57:33.213Z",
+  "updatedAt": "2026-12-08T07:21:46.635Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-08",
+      "file": "data/snapshots/2026-12-08.json",
+      "quote": {
+        "text": "凡人、笨蛋！",
+        "from": "维多利加·德·布洛瓦",
+        "author": "",
+        "type": "动画",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-07",
       "file": "data/snapshots/2026-12-07.json",
@@ -647,17 +658,6 @@
         "text": "枝上柳绵吹又少。天涯何处无芳草。",
         "from": "蝶恋花·春景",
         "author": "苏轼",
-        "type": "诗词",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-07",
-      "file": "data/snapshots/2026-10-07.json",
-      "quote": {
-        "text": "思君如满月，夜夜减清辉。",
-        "from": "赋得自君之出矣",
-        "author": "张九龄",
         "type": "诗词",
         "source": "hitokoto"
       }
