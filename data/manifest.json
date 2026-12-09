@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-08T07:21:46.635Z",
+  "updatedAt": "2026-12-09T06:18:30.544Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-09",
+      "file": "data/snapshots/2026-12-09.json",
+      "quote": {
+        "text": "无垢清净光，慧日破诸暗，能伏灾风火，普明照世间。",
+        "from": "法华经",
+        "author": "鸠摩罗什",
+        "type": "哲学",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-08",
       "file": "data/snapshots/2026-12-08.json",
@@ -647,17 +658,6 @@
         "text": "沧海月明珠有泪，蓝田日暖玉生烟。",
         "from": "锦瑟",
         "author": "李商隐",
-        "type": "诗词",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-08",
-      "file": "data/snapshots/2026-10-08.json",
-      "quote": {
-        "text": "枝上柳绵吹又少。天涯何处无芳草。",
-        "from": "蝶恋花·春景",
-        "author": "苏轼",
         "type": "诗词",
         "source": "hitokoto"
       }
