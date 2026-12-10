@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-09T06:18:30.544Z",
+  "updatedAt": "2026-12-10T10:05:57.673Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-10",
+      "file": "data/snapshots/2026-12-10.json",
+      "quote": {
+        "text": "我只是做了我能做的事，没有时间想将来。",
+        "from": "秒速五厘米",
+        "author": "",
+        "type": "动画",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-09",
       "file": "data/snapshots/2026-12-09.json",
@@ -648,17 +659,6 @@
         "from": "王希明",
         "author": "",
         "type": "哲学",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-09",
-      "file": "data/snapshots/2026-10-09.json",
-      "quote": {
-        "text": "沧海月明珠有泪，蓝田日暖玉生烟。",
-        "from": "锦瑟",
-        "author": "李商隐",
-        "type": "诗词",
         "source": "hitokoto"
       }
     }
