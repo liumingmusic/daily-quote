@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-10T10:05:57.673Z",
+  "updatedAt": "2026-12-11T11:18:20.805Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-11",
+      "file": "data/snapshots/2026-12-11.json",
+      "quote": {
+        "text": "虽然人生在世有种种不如意，但你仍可以在幸福与不幸中做选择。",
+        "from": "写给新的一年",
+        "author": "王小波",
+        "type": "哲学",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-10",
       "file": "data/snapshots/2026-12-10.json",
@@ -648,17 +659,6 @@
         "from": "雪中悍刀行",
         "author": "烽火戏诸侯",
         "type": "动画",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-10",
-      "file": "data/snapshots/2026-10-10.json",
-      "quote": {
-        "text": "我们等待着戈多，在等待的过程中发现戈多就是等待本身。",
-        "from": "王希明",
-        "author": "",
-        "type": "哲学",
         "source": "hitokoto"
       }
     }
