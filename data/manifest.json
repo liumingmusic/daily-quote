@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-11T11:18:20.805Z",
+  "updatedAt": "2026-12-12T11:39:03.105Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-12",
+      "file": "data/snapshots/2026-12-12.json",
+      "quote": {
+        "text": "得来不易的机会，会让所有的动物去做原来不喜欢做的事。",
+        "from": "我是猫",
+        "author": "夏目漱石",
+        "type": "文学",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-11",
       "file": "data/snapshots/2026-12-11.json",
@@ -648,17 +659,6 @@
         "from": "心我论",
         "author": "侯世达",
         "type": "哲学",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-11",
-      "file": "data/snapshots/2026-10-11.json",
-      "quote": {
-        "text": "人生当苦无妨，良人当归即好。",
-        "from": "雪中悍刀行",
-        "author": "烽火戏诸侯",
-        "type": "动画",
         "source": "hitokoto"
       }
     }
