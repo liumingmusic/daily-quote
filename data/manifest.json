@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-12T11:39:03.105Z",
+  "updatedAt": "2026-12-13T09:23:09.109Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-13",
+      "file": "data/snapshots/2026-12-13.json",
+      "quote": {
+        "text": "让我们泰然若素，与自己的时代狭路相逢。",
+        "from": "辛白林",
+        "author": "莎翁",
+        "type": "文学",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-12",
       "file": "data/snapshots/2026-12-12.json",
@@ -648,17 +659,6 @@
         "from": "我在精神病院学斩神",
         "author": "三九音域",
         "type": "文学",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-12",
-      "file": "data/snapshots/2026-10-12.json",
-      "quote": {
-        "text": "事实上，你在所有地方都死了，除去某一处小小所在（这里）。",
-        "from": "心我论",
-        "author": "侯世达",
-        "type": "哲学",
         "source": "hitokoto"
       }
     }
