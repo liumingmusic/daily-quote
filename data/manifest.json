@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-13T09:23:09.109Z",
+  "updatedAt": "2026-12-14T09:47:16.851Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-14",
+      "file": "data/snapshots/2026-12-14.json",
+      "quote": {
+        "text": "江流天地外，山色有无中。",
+        "from": "汉江临泛 / 汉江临眺",
+        "author": "王维",
+        "type": "诗词",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-13",
       "file": "data/snapshots/2026-12-13.json",
@@ -647,17 +658,6 @@
         "text": "你一世，我一世，要久要久，不要离！",
         "from": "田所浩二",
         "author": "田所浩二",
-        "type": "文学",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-13",
-      "file": "data/snapshots/2026-10-13.json",
-      "quote": {
-        "text": "神明高悬于月，凡人执刀向天。",
-        "from": "我在精神病院学斩神",
-        "author": "三九音域",
         "type": "文学",
         "source": "hitokoto"
       }
