@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-14T09:47:16.851Z",
+  "updatedAt": "2026-12-15T15:53:18.269Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-15",
+      "file": "data/snapshots/2026-12-15.json",
+      "quote": {
+        "text": "越是试着忘记，越是记得深刻。",
+        "from": "天空之城",
+        "author": "",
+        "type": "动画",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-14",
       "file": "data/snapshots/2026-12-14.json",
@@ -648,17 +659,6 @@
         "from": "游戏王5DS",
         "author": "杰克·阿特拉斯",
         "type": "动画",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-14",
-      "file": "data/snapshots/2026-10-14.json",
-      "quote": {
-        "text": "你一世，我一世，要久要久，不要离！",
-        "from": "田所浩二",
-        "author": "田所浩二",
-        "type": "文学",
         "source": "hitokoto"
       }
     }
