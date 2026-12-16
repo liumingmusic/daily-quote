@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-15T15:53:18.269Z",
+  "updatedAt": "2026-12-16T09:40:31.559Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-16",
+      "file": "data/snapshots/2026-12-16.json",
+      "quote": {
+        "text": "追逐影子的人，自己就是影子。",
+        "from": "荷马史诗",
+        "author": "荷马",
+        "type": "文学",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-15",
       "file": "data/snapshots/2026-12-15.json",
@@ -647,17 +658,6 @@
         "text": "难道没被攻略的女主就要一辈子只爱恋男主孤独终老吗！",
         "from": "键等",
         "author": "藤林椋",
-        "type": "动画",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-15",
-      "file": "data/snapshots/2026-10-15.json",
-      "quote": {
-        "text": "王只有一个！那就是我！",
-        "from": "游戏王5DS",
-        "author": "杰克·阿特拉斯",
         "type": "动画",
         "source": "hitokoto"
       }
