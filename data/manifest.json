@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-17T02:00:02.108Z",
+  "updatedAt": "2026-12-18T01:07:49.888Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-18",
+      "file": "data/snapshots/2026-12-18.json",
+      "quote": {
+        "text": "因为我们都是寂寞的生物，所以才会变得如此众多吧。",
+        "from": "相合之物",
+        "author": "",
+        "type": "动画",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-17",
       "file": "data/snapshots/2026-12-17.json",
@@ -648,17 +659,6 @@
         "from": "满江红（小住京华）",
         "author": "秋瑾",
         "type": "诗词",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-17",
-      "file": "data/snapshots/2026-10-17.json",
-      "quote": {
-        "text": "眼睛是心灵的窗户。",
-        "from": "达芬奇",
-        "author": "",
-        "type": "哲学",
         "source": "hitokoto"
       }
     }
