@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-18T01:07:49.888Z",
+  "updatedAt": "2026-12-19T00:58:38.548Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-19",
+      "file": "data/snapshots/2026-12-19.json",
+      "quote": {
+        "text": "加油",
+        "from": "自编",
+        "author": "",
+        "type": "动画",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-18",
       "file": "data/snapshots/2026-12-18.json",
@@ -648,17 +659,6 @@
         "from": "佚名",
         "author": "",
         "type": "哲学",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-18",
-      "file": "data/snapshots/2026-10-18.json",
-      "quote": {
-        "text": "身不得，男儿列，心却比，男儿烈。",
-        "from": "满江红（小住京华）",
-        "author": "秋瑾",
-        "type": "诗词",
         "source": "hitokoto"
       }
     }
