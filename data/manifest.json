@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-19T00:58:38.548Z",
+  "updatedAt": "2026-12-20T00:19:55.889Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-20",
+      "file": "data/snapshots/2026-12-20.json",
+      "quote": {
+        "text": "你还是这么冷漠啊。不过，仅此而已的话，我是不会泄气的。",
+        "from": "银魂",
+        "author": "",
+        "type": "动画",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-19",
       "file": "data/snapshots/2026-12-19.json",
@@ -648,17 +659,6 @@
         "from": "海马濑人",
         "author": "",
         "type": "动画",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-20",
-      "file": "data/snapshots/2026-10-20.json",
-      "quote": {
-        "text": "有些规则是给需要规则的人准备的。",
-        "from": "佚名",
-        "author": "",
-        "type": "哲学",
         "source": "hitokoto"
       }
     }
