@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-20T00:19:55.889Z",
+  "updatedAt": "2026-12-21T00:51:54.340Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-21",
+      "file": "data/snapshots/2026-12-21.json",
+      "quote": {
+        "text": "少年易老学难成，一寸光阴不可轻。",
+        "from": "劝学诗 / 偶成",
+        "author": "朱熹",
+        "type": "诗词",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-20",
       "file": "data/snapshots/2026-12-20.json",
@@ -648,17 +659,6 @@
         "from": "庄子·徐无鬼",
         "author": "庄子",
         "type": "哲学",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-21",
-      "file": "data/snapshots/2026-10-21.json",
-      "quote": {
-        "text": "强韧，无敌，最强！玉碎，粉碎，大喝彩！",
-        "from": "海马濑人",
-        "author": "",
-        "type": "动画",
         "source": "hitokoto"
       }
     }
