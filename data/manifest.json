@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-21T00:51:54.340Z",
+  "updatedAt": "2026-12-22T02:58:05.861Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-22",
+      "file": "data/snapshots/2026-12-22.json",
+      "quote": {
+        "text": "忘掉一个人的劣根性就像把千辛万苦赚来的钱扔掉一样。",
+        "from": "人生的智慧",
+        "author": "叔本华",
+        "type": "哲学",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-21",
       "file": "data/snapshots/2026-12-21.json",
@@ -648,17 +659,6 @@
         "from": "绝句漫兴九首·其七",
         "author": "杜甫",
         "type": "诗词",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-22",
-      "file": "data/snapshots/2026-10-22.json",
-      "quote": {
-        "text": "将盈耆欲，长好恶，则性命之情病矣。",
-        "from": "庄子·徐无鬼",
-        "author": "庄子",
-        "type": "哲学",
         "source": "hitokoto"
       }
     }
