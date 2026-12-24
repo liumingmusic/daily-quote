@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-23T01:54:53.577Z",
+  "updatedAt": "2026-12-24T02:08:55.130Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-24",
+      "file": "data/snapshots/2026-12-24.json",
+      "quote": {
+        "text": "存人失地，人地皆存。存地失人，人地皆失。",
+        "from": "在晋绥干部会议上的讲话",
+        "author": "毛泽东",
+        "type": "文学",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-23",
       "file": "data/snapshots/2026-12-23.json",
@@ -647,17 +658,6 @@
         "text": "偶尔的停顿和修整，对于人生是非常必要的。",
         "from": "随记",
         "author": "",
-        "type": "哲学",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-24",
-      "file": "data/snapshots/2026-10-24.json",
-      "quote": {
-        "text": "人类侥幸拥有了智慧，就应该善用它。",
-        "from": "意林",
-        "author": "王小波",
         "type": "哲学",
         "source": "hitokoto"
       }
