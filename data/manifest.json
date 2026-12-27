@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-26T01:57:57.860Z",
+  "updatedAt": "2026-12-27T01:07:50.462Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-27",
+      "file": "data/snapshots/2026-12-27.json",
+      "quote": {
+        "text": "哪怕是打断你的手脚，也要把你带回去。",
+        "from": "火影忍者",
+        "author": "",
+        "type": "动画",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-26",
       "file": "data/snapshots/2026-12-26.json",
@@ -648,17 +659,6 @@
         "from": "夜的命名术",
         "author": "会说话的肘子",
         "type": "文学",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-28",
-      "file": "data/snapshots/2026-10-28.json",
-      "quote": {
-        "text": "将盈耆欲，长好恶，则性命之情病矣。",
-        "from": "庄子·徐无鬼",
-        "author": "庄子",
-        "type": "哲学",
         "source": "hitokoto"
       }
     }
