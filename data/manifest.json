@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-27T01:07:50.462Z",
+  "updatedAt": "2026-12-28T01:53:03.984Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-28",
+      "file": "data/snapshots/2026-12-28.json",
+      "quote": {
+        "text": "前进吧，星星在你的头上闪耀哦！",
+        "from": "四月是你的谎言",
+        "author": "",
+        "type": "动画",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-27",
       "file": "data/snapshots/2026-12-27.json",
@@ -648,17 +659,6 @@
         "from": "我的精神家园",
         "author": "王小波",
         "type": "哲学",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-29",
-      "file": "data/snapshots/2026-10-29.json",
-      "quote": {
-        "text": "朋友啊你要明白，我们不能用温柔去应对黑暗，要用火。",
-        "from": "夜的命名术",
-        "author": "会说话的肘子",
-        "type": "文学",
         "source": "hitokoto"
       }
     }
