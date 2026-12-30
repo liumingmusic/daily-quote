@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-29T04:05:29.483Z",
+  "updatedAt": "2026-12-30T02:21:33.289Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-30",
+      "file": "data/snapshots/2026-12-30.json",
+      "quote": {
+        "text": "造物无言却有情，每于寒尽觉春生。",
+        "from": "新雷",
+        "author": "张维屏",
+        "type": "诗词",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-29",
       "file": "data/snapshots/2026-12-29.json",
@@ -648,17 +659,6 @@
         "from": "法华经",
         "author": "鸠摩罗什",
         "type": "哲学",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-10-31",
-      "file": "data/snapshots/2026-10-31.json",
-      "quote": {
-        "text": "死亡过于绝对，而活着，则有无限的可能。",
-        "from": "冰与火之歌",
-        "author": "",
-        "type": "文学",
         "source": "hitokoto"
       }
     }
