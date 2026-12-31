@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-30T02:21:33.289Z",
+  "updatedAt": "2026-12-31T02:04:52.995Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2026-12-31",
+      "file": "data/snapshots/2026-12-31.json",
+      "quote": {
+        "text": "我们感到不满的原因就在于我们试图不断地提高自己的要求。",
+        "from": "人生的智慧",
+        "author": "叔本华",
+        "type": "哲学",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-30",
       "file": "data/snapshots/2026-12-30.json",
@@ -647,17 +658,6 @@
         "text": "一个人若是没有热情，他将一事无成，而热情的基点正是责任心。",
         "from": "名人名言",
         "author": "托尔斯泰",
-        "type": "哲学",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-11-01",
-      "file": "data/snapshots/2026-11-01.json",
-      "quote": {
-        "text": "无垢清净光，慧日破诸暗，能伏灾风火，普明照世间。",
-        "from": "法华经",
-        "author": "鸠摩罗什",
         "type": "哲学",
         "source": "hitokoto"
       }
