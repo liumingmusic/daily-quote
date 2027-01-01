@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-31T02:04:52.995Z",
+  "updatedAt": "2027-01-01T02:21:06.701Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2027-01-01",
+      "file": "data/snapshots/2027-01-01.json",
+      "quote": {
+        "text": "二八原则：做最关键的20%，就可以解决80%的问题。",
+        "from": "精准努力：刘媛媛的逆袭课",
+        "author": "刘媛媛",
+        "type": "文学",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2026-12-31",
       "file": "data/snapshots/2026-12-31.json",
@@ -648,17 +659,6 @@
         "from": "好好说话",
         "author": "",
         "type": "文学",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-11-02",
-      "file": "data/snapshots/2026-11-02.json",
-      "quote": {
-        "text": "一个人若是没有热情，他将一事无成，而热情的基点正是责任心。",
-        "from": "名人名言",
-        "author": "托尔斯泰",
-        "type": "哲学",
         "source": "hitokoto"
       }
     }
