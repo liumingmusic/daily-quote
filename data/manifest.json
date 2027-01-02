@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2027-01-01T02:21:06.701Z",
+  "updatedAt": "2027-01-02T02:21:23.653Z",
   "count": 60,
   "snapshots": [
+    {
+      "date": "2027-01-02",
+      "file": "data/snapshots/2027-01-02.json",
+      "quote": {
+        "text": "只有当不幸真的到来时，我们才会怀念和渴望那些逝去的美好时光。",
+        "from": "人生的智慧",
+        "author": "叔本华",
+        "type": "哲学",
+        "source": "hitokoto"
+      }
+    },
     {
       "date": "2027-01-01",
       "file": "data/snapshots/2027-01-01.json",
@@ -648,17 +659,6 @@
         "from": "网络",
         "author": "postman开发人员",
         "type": "哲学",
-        "source": "hitokoto"
-      }
-    },
-    {
-      "date": "2026-11-03",
-      "file": "data/snapshots/2026-11-03.json",
-      "quote": {
-        "text": "世界上没有一条河不拐弯，但最终都要流向大海。",
-        "from": "好好说话",
-        "author": "",
-        "type": "文学",
         "source": "hitokoto"
       }
     }
